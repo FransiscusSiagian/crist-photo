@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fransiscussiagian.github.io/crist-photo/sitemap.xml

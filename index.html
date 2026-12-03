@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,28 +7,42 @@
 <meta name="description" content="Foto pernikahan adat Batak, studio photoshoot, dan outdoor oleh Crist Photo. Hubungi lewat WhatsApp untuk jadwal dan penawaran.">
 <meta property="og:title" content="Crist Photo | Batak Wedding Photographer">
 <meta property="og:description" content="Pernikahan adat Batak, diabadikan dengan rapi.">
-<meta property="og:image" content="og-image.jpg">
+<meta property="og:image" content="https://fransiscussiagian.github.io/crist-photo/og-image.jpg">
+<meta property="og:url" content="https://fransiscussiagian.github.io/crist-photo/">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0707">
+<link rel="canonical" href="https://fransiscussiagian.github.io/crist-photo/">
+<link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
+<script>try{if(sessionStorage.getItem("pre"))document.documentElement.classList.add("nopre");else sessionStorage.setItem("pre","1")}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Crist Photo","telephone":"+6285216356655","sameAs":["https://www.instagram.com/crist_sam91"]}</script>
+<noscript><style>
+.pre{display:none}.story{height:auto}.pin{position:relative;height:auto;overflow:visible}
+.story .hero{height:auto;display:flex;flex-direction:column;padding-top:90px}
+.story .hero .stage,.dock{display:none!important}.strip-wrap{overflow-x:auto}.c5 .grid{width:auto}
+.hero-copy,.chap{position:relative!important;top:auto;bottom:auto;left:auto;right:auto;width:auto!important;max-width:none!important;opacity:1!important;transform:none!important;display:block!important;padding:40px clamp(16px,4vw,56px)}
+.m>span,.actions{transform:none!important;opacity:1!important;animation:none!important}
+.chap.c2,.chap.c3,.rail,.chapnum{display:none!important}
+.c7 .packs{display:flex;overflow-x:auto}.top{position:relative}
+</style></noscript>
 </head>
 <body>
 <div class="pre" aria-hidden="true"><div class="blades"><i></i><i></i><i></i><i></i><i></i><i></i></div><img src="img/logo.png" width="477" height="307" alt=""></div>
 <a class="skip" href="#karya">Lewati ke karya</a>
-<header class="top">
+<header class="top" id="top">
+  <nav class="tabs" aria-label="Menu utama"><a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#layanan">Layanan</a><a href="#paket">Paket</a></nav>
   <a class="brand" href="#atas" aria-label="Crist Photo, ke atas"><img src="img/logo.png" width="477" height="307" alt="Crist Photo"></a>
-  <nav class="tabs" aria-label="Menu utama">
-    <a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#layanan">Layanan</a><a href="#paket">Paket</a><a href="#kontak">Kontak</a>
-  </nav>
-  <button class="theme" id="theme" type="button" aria-label="Ganti tema terang atau gelap"><span class="knob"></span></button>
+  <div class="r"><a class="kt" href="#kontak">Kontak</a><button class="theme" id="theme" type="button" aria-label="Ganti tema terang atau gelap"><span class="knob"></span></button></div>
 </header>
 
 <main id="atas">
-<section class="hero">
+<section class="story" id="story"><div class="pin"><div class="hero"><div class="glow" aria-hidden="true"></div>
   <div class="hero-copy">
     <p class="label rule hl"><span class="m"><span>Batak Wedding Photographer</span></span></p>
     <h1><span class="m"><span>Pernikahan adat Batak,</span></span> <span class="m"><span>diabadikan dengan rapi.</span></span></h1>
@@ -39,7 +53,14 @@
     </div>
   </div>
   <div class="stage" id="hero-frame" role="img" aria-label="Animasi kamera DSLR 3D">
-    <div class="cam" aria-hidden="true">
+    <svg class="rumah" viewBox="-10 -20 420 340" aria-hidden="true" focusable="false">
+    <path d="M0 40L40 0H360L400 40L330 110H70ZM40 0L20 -18M360 0L380 -18"/>
+    <path d="M200 0V110M70 40H330M120 75H280"/>
+    <path d="M100 110V220H300V110M180 220V160H220V220"/>
+    <path d="M100 135H300M100 195H300M100 165l11 -12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 l11 -12 l11 12 " transform="translate(0 0)"/>
+    <path d="M100 220V300M150 220V300M200 220V300M250 220V300M300 220V300M60 300H340"/>
+  </svg>
+  <div class="cam" aria-hidden="true">
       <canvas id="cam3d"></canvas>
       <svg class="cam2d" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
         <rect class="ring r1" x="88" y="157" width="224" height="224"/><rect class="ring r2" x="88" y="157" width="224" height="224"/>
@@ -57,25 +78,9 @@
     <p class="rd"><span class="afw"><span class="af1">READY</span><span class="af2">SNAP</span></span><span class="spec">1/250 · F2.8 · ISO 100</span><span>FRAME <b id="cnt">0001</b></span></p>
     <div class="bars" id="bars"></div>
   </div>
-</section>
-
-<section class="info" aria-label="Info singkat">
-  <p class="c"><span class="row"><span class="label">Spesialisasi</span><b class="n"></b></span><strong>Pernikahan adat Batak</strong><small>Juga studio dan outdoor</small></p>
-  <a class="c" href="https://wa.me/6285216356655" target="_blank" rel="noopener"><span class="row"><span class="label">WhatsApp</span><b class="n"></b></span><strong>0852 1635 6655</strong><small>Ketuk untuk chat</small></a>
-  <a class="c" href="https://www.instagram.com/crist_sam91" target="_blank" rel="noopener"><span class="row"><span class="label">Instagram</span><b class="n"></b></span><strong>@crist_sam91</strong><small>Lihat karya terbaru</small></a>
-</section>
-
-<section id="tentang" class="sec split about">
-  <div class="slotbox portrait cut"><span>Slot foto diri <em class="slot">[unggah foto]</em></span></div>
-  <div>
-    <p class="label rule">Tentang</p>
-    <h2>Fotografer di balik Crist Photo.</h2>
-    <p>Saya <em class="slot">[nama lengkap]</em>, fotografer di balik Crist Photo, dengan fokus pada pernikahan adat Batak.</p>
-    <p class="slot-p"><em class="slot">[Tambahkan cerita Anda: sejak kapan memotret, mengapa fokus pada adat Batak, gaya foto Anda. Peralatan boleh disebut.]</em></p>
-  </div>
-</section>
-
-<section id="karya" class="sec">
+  <div class="chap c2"><p class="label rule">Detail</p><h2>Setiap prosesi, terekam utuh.</h2><p class="lead">Dari awal sampai akhir acara, momen penting diabadikan dengan rapi.</p></div>
+  <div class="chap c3"><p class="label rule">Cahaya</p><h2>Cahaya yang tepat, di waktu yang tepat.</h2><p class="lead">Di studio maupun di luar ruangan, suasana dipilih sesuai cerita Anda.</p><div class="actions"><a class="btn solid cut" href="https://wa.me/6285216356655" target="_blank" rel="noopener">Chat WhatsApp</a></div></div>
+  <div class="chap c5" id="karya">
   <p class="label rule">Karya</p>
   <h2>Pilih kategori.</h2>
   <div class="filters" role="group" aria-label="Filter karya">
@@ -84,10 +89,9 @@
     <button data-f="studio" type="button">Studio</button>
     <button data-f="outdoor" type="button">Outdoor</button>
   </div>
-  <div class="grid" id="grid"></div>
-</section>
-
-<section id="layanan" class="sec split">
+  <div class="strip-wrap"><div class="grid" id="grid"></div></div>
+</div>
+  <div class="chap c6" id="layanan">
   <div>
     <p class="label rule">Layanan</p>
     <h2>Tiga jenis sesi.</h2>
@@ -97,14 +101,39 @@
     <li class="svc"><h3>Studio photoshoot</h3><p><em class="slot">[rincian layanan]</em></p><a href="https://wa.me/6285216356655?text=Halo%20Crist%20Photo%2C%20saya%20ingin%20bertanya%20soal%20foto%20studio." target="_blank" rel="noopener">Tanya lewat WhatsApp</a></li>
     <li class="svc"><h3>Outdoor</h3><p><em class="slot">[rincian layanan]</em></p><a href="https://wa.me/6285216356655?text=Halo%20Crist%20Photo%2C%20saya%20ingin%20bertanya%20soal%20foto%20outdoor." target="_blank" rel="noopener">Tanya lewat WhatsApp</a></li>
   </ol>
-</section>
-
-<section id="paket" class="sec band">
+</div>
+  <div class="chap c7" id="paket">
   <p class="label rule">Paket</p>
   <h2>Pilih paket.</h2>
   <p class="muted">Tiga paket di bawah. Rincian disesuaikan dengan acara Anda, tanyakan lewat WhatsApp.</p>
   <div class="packs"><article class="pk"><div class="row"><b class="n">01</b></div><h3>Pernikahan adat Batak</h3><p>Liputan prosesi adat dan pemberkatan, dari awal sampai akhir acara.</p><ul><li>Durasi liputan <em class="slot">[isi]</em></li><li>Jumlah fotografer <em class="slot">[isi]</em></li><li>Jumlah foto edit <em class="slot">[isi]</em></li><li>File digital <em class="slot">[isi]</em></li><li>Album atau cetak <em class="slot">[isi]</em></li></ul><p class="price"><span class="label">Harga</span><em class="slot">[Rp ...]</em></p><a class="btn solid" href="https://wa.me/6285216356655?text=Halo%20Crist%20Photo%2C%20saya%20tertarik%20dengan%20paket%20pernikahan%20adat%20Batak." target="_blank" rel="noopener">Tanya paket ini</a></article><article class="pk"><div class="row"><b class="n">02</b></div><h3>Studio photoshoot</h3><p>Sesi foto di studio untuk pasangan, keluarga, atau potret pribadi.</p><ul><li>Durasi liputan <em class="slot">[isi]</em></li><li>Jumlah foto edit <em class="slot">[isi]</em></li><li>File digital <em class="slot">[isi]</em></li><li>Album atau cetak <em class="slot">[isi]</em></li></ul><p class="price"><span class="label">Harga</span><em class="slot">[Rp ...]</em></p><a class="btn solid" href="https://wa.me/6285216356655?text=Halo%20Crist%20Photo%2C%20saya%20tertarik%20dengan%20paket%20studio%20photoshoot." target="_blank" rel="noopener">Tanya paket ini</a></article><article class="pk"><div class="row"><b class="n">03</b></div><h3>Outdoor</h3><p>Sesi foto di lokasi pilihan Anda, memanfaatkan cahaya alami.</p><ul><li>Durasi liputan <em class="slot">[isi]</em></li><li>Jumlah foto edit <em class="slot">[isi]</em></li><li>File digital <em class="slot">[isi]</em></li><li>Album atau cetak <em class="slot">[isi]</em></li></ul><p class="price"><span class="label">Harga</span><em class="slot">[Rp ...]</em></p><a class="btn solid" href="https://wa.me/6285216356655?text=Halo%20Crist%20Photo%2C%20saya%20tertarik%20dengan%20paket%20outdoor." target="_blank" rel="noopener">Tanya paket ini</a></article></div>
+</div>
+  <div class="rail" aria-hidden="true"><i class="on"></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i></div>
+  <p class="chapnum" aria-hidden="true"><span id="cn">01 · Prosesi</span></p>
+</div></div></section>
+
+<div class="orn" aria-hidden="true"><i></i></div>
+
+<section class="info" aria-label="Info singkat">
+  <p class="c"><span class="row"><span class="label">Spesialisasi</span><b class="n">01</b></span><strong>Pernikahan adat Batak</strong><small>Juga studio dan outdoor</small></p>
+  <a class="c" href="https://wa.me/6285216356655" target="_blank" rel="noopener"><span class="row"><span class="label">WhatsApp</span><b class="n">02</b></span><strong>0852 1635 6655</strong><small>Ketuk untuk chat</small></a>
+  <a class="c" href="https://www.instagram.com/crist_sam91" target="_blank" rel="noopener"><span class="row"><span class="label">Instagram</span><b class="n">03</b></span><strong>@crist_sam91</strong><small>Lihat karya terbaru</small></a>
 </section>
+
+<div class="orn" aria-hidden="true"><i></i></div>
+
+<section class="sec about" id="tentang" aria-labelledby="tentang-h">
+  <figure class="about-photo" id="about-photo"><div class="slotbox portrait cut"><span><b>Foto fotografer</b><br>Isi <code>FOTOGRAFER</code> di script.js, contoh <code>img/fotografer.webp</code></span></div></figure>
+  <div class="about-copy">
+    <p class="label rule">Tentang</p>
+    <h2 id="tentang-h">Fotografer di balik Crist Photo.</h2>
+    <p>Saya <em class="slot">[nama lengkap]</em>, fotografer di balik Crist Photo, dengan fokus pada pernikahan adat Batak.</p>
+    <p class="slot-p"><em class="slot">[Tambahkan cerita Anda: sejak kapan memotret, mengapa fokus pada adat Batak, gaya foto Anda. Peralatan boleh disebut.]</em></p>
+    <div class="actions"><a class="btn solid cut" href="https://wa.me/6285216356655" target="_blank" rel="noopener">Chat WhatsApp</a></div>
+  </div>
+</section>
+
+<div class="orn" aria-hidden="true"><i></i></div>
 
 <section class="sec how">
   <p class="label rule">Cara pesan</p>
@@ -153,6 +182,7 @@
 </main>
 
 <footer class="foot">
+  <div class="orn" aria-hidden="true"><i></i></div>
   <div class="foot-grid">
     <div class="foot-brand">
       <img src="img/logo.png" width="477" height="307" alt="Crist Photo" class="foot-logo">
